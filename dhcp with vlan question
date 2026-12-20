@@ -1,3 +1,0 @@
-DHCP with VLAN:A company has 2 departments,HR & IT , operating on separate VLANS,The company wants to configure a  Cisco router to provide automatic address allocation to bth deaptartmnyts
-             using dhcp
-REQ: 1 router ,1Switch , 4pcs
