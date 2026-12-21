@@ -1,9 +1,170 @@
-It contains these sections:
-Project Title: Cisco Packet Tracer — Networking & Cybersecurity Projects.
-Introduction: Explains that the repository contains practical networking labs and simulations.
-Repository Contents: Network topologies, IP addressing, routing, switching, troubleshooting and security.
-Tools & Technologies: Cisco Packet Tracer, routers, switches, TCP/IP, IPv4 and VLANs.
-Project Files: Explains .pkt and .pka formats.
-Learning Objectives: Documents the networking concepts you are developing.
-How to Use: Instructions to download and open the files.
-About: Introduces you as a Computer Engineering student learning networking and cybersecurity.
+Cisco Packet Tracer — Networking & Cybersecurity Projects
+Introduction
+A collection of hands-on networking labs and simulations created while learning Computer Networking and Cybersecurity.
+ Topics Covered
+- IP Addressing & Subnetting
+- VLAN Configuration
+- DHCP
+- Static & Default Routing
+- Switching & Routing
+- Network Troubleshooting
+- Basic Network Security
+
+Tools & Technologies
+Cisco Packet Tracer
+WireGuard
+
+Project Files
+.pkt– Network simulation files
+.pka – Packet Tracer activity files
+
+Practical 1 – Basic Connectivity Between Two PCs
+Problem Statement: An office has two computers that need to communicate with each other. Configure both computers with IP addresses belonging to the same network and verify connectivity.
+Topology:
+2 PCs
+Configuration:
+Assign IP addresses to both PCs.
+PC0: 10.10.10.1
+PC1: 10.10.10.2
+Verify connectivity using the command prompt.
+Commands Used:
+ipconfig
+ipconfig /all
+ping
+Conclusion: Established communication between two PCs using IP addressing within the same network.
+File: start of cisco.pkt
+
+Practical 2 – Connecting Multiple PCs Using a Switch
+Problem Statement: Connect four computers using a switch and configure them to communicate within the same network.
+Topology:
+1 Cisco 2960 Switch
+4 PCs
+Copper Straight-Through cables
+Configuration:
+Connect all four PCs to the switch.
+Assign IPv4 addresses within the same network.
+Verify connectivity between PCs using ping commands.
+Conclusion: Successfully configured a basic LAN using a switch and verified communication between connected computers.
+File: start of cisco.pkt
+
+Practical 3 – Inter-Network Communication Using a Router
+Problem Statement: An oganisation has two departments, HR and IT, operating on separate networks. Configure a router to allow communication between both departments.
+Configuration:
+Configure separate IP networks for HR and IT.
+Configure the router interfaces with appropriate IP addresses.
+Connect the departmental networks to the router.
+Verify communication between both networks using ping.
+Conclusion: Configured routing between two different networks and established inter-network communication.
+File: start of cisco.pkt
+
+Practical 4 – Inter-VLAN Routing
+Problem Statement: Configure inter-VLAN routing to allow devices belonging to different VLANs to communicate with each other.
+Topology:
+Cisco 4331 router(s)
+4 Cisco 2960 switches
+2 PCs per switch
+GLC-T module where required
+Configuration:
+Configure separate VLANs.
+Assign switch ports to the appropriate VLANs.
+Configure trunk links and router interfaces for inter-VLAN communication.
+Configure the necessary IP addresses and gateways.
+Verify connectivity between VLANs.
+Conclusion: Implemented inter-VLAN routing to enable communication between devices belonging to different VLANs.
+File: inter vlan.pkt
+
+Practical 5 – Inter-VLAN Routing with ACL
+Problem Statement: Configure inter-VLAN routing with Access Control Lists (ACLs) to control communication between different VLANs.
+Configuration:
+Create and configure VLANs.
+Configure inter-VLAN routing.
+Apply ACL rules to control permitted and restricted traffic.
+Test communication between VLANs according to the configured access rules.
+Conclusion: Implemented inter-VLAN routing with ACL-based traffic filtering to control communication between network segments.
+File: Inter vlan +acl.pkt
+
+Practical 6 – DHCP Configuration Without VLAN
+Problem Statement: A small organisation has four PCs connected to a switch. Configure a Cisco router as a DHCP server to automatically assign IP addresses to all PCs without using VLANs.
+Topology:
+1 Router
+1 Switch
+4 PCs
+Configuration:
+Configure the router as a DHCP server.
+Define the DHCP address pool.
+Configure the network and default gateway.
+Connect all PCs to the switch.
+Enable DHCP on each PC and verify automatic IP allocation.
+Conclusion: Successfully configured DHCP without VLANs to automatically assign IP addresses to connected PCs.
+File: dhcp with and without vlan.pkt
+
+Practical 7 – DHCP Configuration With VLAN
+Problem Statement: A company has two departments, HR and IT, operating on separate VLANs. Configure a Cisco router to provide automatic IP address allocation to both departments using DHCP.
+Topology:
+1 Router
+1 Switch
+4 PCs
+2 VLANs: HR and IT
+Configuration:
+Create separate VLANs for HR and IT.
+Assign PCs to their respective VLANs.
+Configure inter-VLAN routing.
+Configure separate DHCP pools for both VLANs.
+Configure the appropriate default gateways.
+Verify automatic IP allocation on all PCs.
+Conclusion: Configured DHCP for multiple VLANs, allowing PCs in both HR and IT departments to receive IP addresses automatically.
+File: dhcp with and without vlan.pkt
+
+Practical 8 – Network Address Translation (NAT)
+Problem Statement: Configure Network Address Translation in Cisco Packet Tracer to enable communication between an internal network and an external network.
+Configuration:
+Configure internal and external network interfaces.
+Assign appropriate IP addresses.
+Configure NAT translation rules.
+Verify communication between the networks.
+Conclusion: Implemented NAT to facilitate communication between private and external network addresses.
+File: nat.pkt
+
+Practical 9 – Static NAT (SNAT)
+Problem Statment: A small company has an internal web server that needs to be accessible from an external network. Configure Static NAT in Cisco Packet Tracer to map the server's private IP address to a public IP address.
+Topology:
+1 Router
+2 Switches
+1 PC (Internal Network)
+1 Server (External Network)
+Configuration:
+Configure the internal and external network interfaces.
+Assign a private IP address to the internal web server.
+Configure a static one-to-one NAT mapping between the private and public IP addresses.
+Verify accessibility from the external network.
+Conclusion: Implemented Static NAT to map a private IP address to a public IP address, enabling external access to the configured server.
+File: snat.pkt
+
+Practical 10 – Static Routing and Default Routing
+Problem Statement: Configure static routing and default routing to enable communication between different networks through routers.
+Configuration:
+Assign IP addresses to router interfaces.
+Configure static routes for specific destination networks.
+Configure a default route for forwarding traffic to an appropriate next hop.
+Verify connectivity between networks using ping and routing table commands.
+Commands Used:
+ip route
+show ip route
+ping
+Conclusion: Configured static and default routes to establish communication between different networks.
+File: static + default routing.pkt
+
+Practical 11 – Static Routing Between Two Routers Without a Switch
+Problem Statement: Establish communication between two different networks using only two routers, without connecting any switches.
+Topology:
+2 Routers
+Direct router-to-router connection
+End-device interfaces or PCs as required by the topology
+Configuration:
+Configure IP addresses on the router interfaces.
+Establish a direct connection between the two routers.
+Configure static routes on both routers.
+Verify connectivity between the networks using ping.
+Inspect routing tables to confirm the configured routes.
+Conclusion: Established communication between two routers using static routing without requiring an intermediate switch.
+File: router to router.pk
